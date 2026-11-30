@@ -30,7 +30,7 @@ const db = firebase.firestore();
 (function () {
   if (typeof emailjs !== 'undefined' && emailjs.init) {
     try {
-      emailjs.init("4YuI0Acrrnq98FLr5"); // Public Key
+      emailjs.init("_Csrn0DFz8y6MFtM9"); // Public Key
     } catch (e) {
       console.warn("EmailJS init fallo:", e);
     }

@@ -2,7 +2,7 @@
 // CONFIGURACIÓN EMAILJS
 // ==============================
 (function () {
-  emailjs.init("4YuI0Acrrnq98FLr5"); // Public Key de EmailJS
+  emailjs.init("_Csrn0DFz8y6MFtM9"); // Public Key de EmailJS
 })();
 
 // ==============================

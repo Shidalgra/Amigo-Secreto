@@ -102,7 +102,7 @@ async function recuperarPassword() {
     email: email,          // Debe coincidir con {{email}} en tu template
     resetLink: data.resetLink // Debe coincidir con {{resetLink}} en tu template
   },
-  "4YuI0Acrrnq98FLr5"    // 🔑 Reemplaza con tu EmailJS Public Key
+  "_Csrn0DFz8y6MFtM9"    // 🔑 Reemplaza con tu EmailJS Public Key
 );
 
     Swal.fire({
