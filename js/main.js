@@ -37,7 +37,7 @@ const db = firebase.firestore();
   } else {
     console.warn("EmailJS SDK no encontrado. Asegúrate de incluir el script en el HTML.");
   }
-});
+})();
 
 // Función para enviar correo usando EmailJS
 async function enviarCorreoAmigoSecreto(nombre, correo, codigo) {
@@ -179,7 +179,10 @@ async function generarSorteo() {
         // Enviar correo con EmailJS (se hace desde el navegador)
         try {
           if (resItem.correo && resItem.correo.trim() !== "") {
-            await enviarCorreoAmigoSecreto(resItem.participante, resItem.correo, resItem.codigo);
+            const enviado = await enviarCorreoAmigoSecreto(resItem.participante, resItem.correo, resItem.codigo);
+            if (!enviado) {
+              console.warn("No se pudo enviar el correo a:", resItem.participante);
+            }
           } else {
             console.warn("Participante sin correo:", resItem.participante);
           }
