@@ -393,7 +393,7 @@ body {
 
   .btn-results,
   .btn-form {
-    width: 70%;
+    width: 100%;
   }
 }
 
@@ -417,7 +417,7 @@ body {
 
   .btn-results,
   .btn-form {
-    width: 70%;
+    width: 100%;
     padding: 10px 16px;
   }
 
